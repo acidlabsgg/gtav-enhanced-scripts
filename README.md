@@ -8,7 +8,7 @@
 
 #### Decompiled .ysc files
 
-[![gv](https://img.shields.io/badge/Game%20Version-Online%201.72%20|%20Build%201013.20-blue)](https://github.com/szalikdev/v-decompiled-scripts)
+[![gv](https://img.shields.io/badge/Game%20Version-Online%201.73%20|%20Build%201158.13-blue)](https://github.com/szalikdev/v-decompiled-scripts)
 
 ## Credits
 
